@@ -88,7 +88,7 @@ with col2:
 # PERBAIKAN DI SINI: Logika harus masuk ke dalam blok IF
 if excel_upload and st.button("Generate QR Codes"):
     try:
-        df = pd.read_excel(excel_upload, header=None)
+        df = pd.read_excel(excel_upload, header=0)
         df = df.iloc[:, :2]
         df.columns = ['Nama', 'SIP']
         
